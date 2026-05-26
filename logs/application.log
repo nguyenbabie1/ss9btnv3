@@ -1,0 +1,29 @@
+2026-05-25T21:32:41.066+07:00  INFO 20940 --- [ss9btvn3] [Test worker] c.e.ss9btvn3.Ss9btvn3ApplicationTests    : Starting Ss9btvn3ApplicationTests using Java 17.0.19 with PID 20940 (started by HCLaptop.com in D:\ss9bt\ss9btvn3)
+2026-05-25T21:32:41.066+07:00 DEBUG 20940 --- [ss9btvn3] [Test worker] c.e.ss9btvn3.Ss9btvn3ApplicationTests    : Running with Spring Boot v3.5.6, Spring v6.2.11
+2026-05-25T21:32:41.066+07:00  INFO 20940 --- [ss9btvn3] [Test worker] c.e.ss9btvn3.Ss9btvn3ApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T21:32:42.532+07:00  INFO 20940 --- [ss9btvn3] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T21:32:42.585+07:00  INFO 20940 --- [ss9btvn3] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 21 ms. Found 0 JPA repository interfaces.
+2026-05-25T21:32:43.561+07:00  INFO 20940 --- [ss9btvn3] [Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-25T21:32:43.700+07:00  INFO 20940 --- [ss9btvn3] [Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-05-25T21:32:43.805+07:00  INFO 20940 --- [ss9btvn3] [Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-25T21:32:44.418+07:00  INFO 20940 --- [ss9btvn3] [Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T21:32:44.462+07:00  INFO 20940 --- [ss9btvn3] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T21:32:45.039+07:00  INFO 20940 --- [ss9btvn3] [Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3e5ebdfe
+2026-05-25T21:32:45.044+07:00  INFO 20940 --- [ss9btvn3] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T21:32:45.135+07:00  WARN 20940 --- [ss9btvn3] [Test worker] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T21:32:45.184+07:00  INFO 20940 --- [ss9btvn3] [Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.40
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T21:32:45.968+07:00  INFO 20940 --- [ss9btvn3] [Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T21:32:45.977+07:00  INFO 20940 --- [ss9btvn3] [Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T21:32:46.244+07:00  WARN 20940 --- [ss9btvn3] [Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T21:32:46.998+07:00  INFO 20940 --- [ss9btvn3] [Test worker] c.e.ss9btvn3.Ss9btvn3ApplicationTests    : Started Ss9btvn3ApplicationTests in 6.64 seconds (process running for 9.202)
+2026-05-25T21:32:47.004+07:00  INFO 20940 --- [ss9btvn3] [Test worker] com.example.ss9btvn3.InventoryService    : Bắt đầu cập nhật kho cho SP: P01, SL: 30
+2026-05-25T21:32:47.878+07:00  INFO 20940 --- [ss9btvn3] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T21:32:47.881+07:00  INFO 20940 --- [ss9btvn3] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-25T21:32:47.893+07:00  INFO 20940 --- [ss9btvn3] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
